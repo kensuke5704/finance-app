@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T05:16:12.983Z",
+  "updatedAt": "2026-12-11T07:19:20.644Z",
   "funds": {
     "03313188": {
-      "price": 47778,
-      "asOfDate": "2026-12-09",
+      "price": 48919,
+      "asOfDate": "2026-12-10",
       "source": "mufg-public",
-      "updatedAt": "2026-12-10T05:16:12.983Z"
+      "updatedAt": "2026-12-11T07:19:20.644Z"
     },
     "0931123C": {
-      "price": 14693,
-      "asOfDate": "2026-12-09",
+      "price": 14749,
+      "asOfDate": "2026-12-10",
       "source": "sbiokasan-public",
-      "updatedAt": "2026-12-10T05:16:12.983Z"
+      "updatedAt": "2026-12-11T07:19:20.644Z"
     }
   },
   "history": {
@@ -41,10 +41,10 @@
         "updatedAt": "2026-12-01T05:09:29.826Z"
       },
       "2026-12": {
-        "price": 47778,
-        "asOfDate": "2026-12-09",
+        "price": 48919,
+        "asOfDate": "2026-12-10",
         "source": "mufg-public",
-        "updatedAt": "2026-12-10T05:16:12.983Z"
+        "updatedAt": "2026-12-11T07:19:20.644Z"
       }
     },
     "0931123C": {
@@ -73,10 +73,10 @@
         "updatedAt": "2026-12-01T05:09:29.826Z"
       },
       "2026-12": {
-        "price": 14693,
-        "asOfDate": "2026-12-09",
+        "price": 14749,
+        "asOfDate": "2026-12-10",
         "source": "sbiokasan-public",
-        "updatedAt": "2026-12-10T05:16:12.983Z"
+        "updatedAt": "2026-12-11T07:19:20.644Z"
       }
     }
   }
